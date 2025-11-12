@@ -1,0 +1,11 @@
+lib: [
+  "_build/install/default/lib/icarus/META"
+  "_build/install/default/lib/icarus/dune-package"
+  "_build/install/default/lib/icarus/opam"
+]
+bin: [
+  "_build/install/default/bin/icarus"
+]
+doc: [
+  "_build/install/default/doc/icarus/README.md"
+]
